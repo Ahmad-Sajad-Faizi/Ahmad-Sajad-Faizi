@@ -1,7 +1,7 @@
 # Hi, I'm Ahmad Sajad Faizi 👋
 
 **Computer Technician | Aspiring Cybersecurity Engineer**  
-📍 Belgium · 🌐 [faizi.ovh](https://faizi.ovh)
+📍 Belgium · 🌐 [faizi.be](https://faizi.be)
 
 > “I learn what needs to be learned, do what needs to be done.”
 
