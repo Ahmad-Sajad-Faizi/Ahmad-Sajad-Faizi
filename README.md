@@ -54,7 +54,7 @@ I currently document real-world lab projects as part of my journey through the *
 
 ### 📫 Connect with me
 
-- 🌐 Website: [faizi.ovh](https://faizi.ovh)
+- 🌐 Website: [faizi.be](https://faizi.be)
 - 💼 LinkedIn: [ahmad-sajad-faizi](https://www.linkedin.com/in/ahmad-sajad-faizi-7bb937265/)
 - ✉️ Email: [ahmadsajadfaizi@gmail.com](mailto:ahmadsajadfaizi@gmail.com)
 - 🐙 GitHub: [Ahmad-Sajad-Faizi](https://github.com/Ahmad-Sajad-Faizi)
